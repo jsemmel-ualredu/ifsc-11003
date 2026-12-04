@@ -1,0 +1,42 @@
+html {
+      box-sizing: border-box;
+    }
+
+    *,
+    *:before,
+    *:after {
+      box-sizing: border-box;
+    }
+
+    /* Starter */
+    main>* {
+      font-family: Avenir, Montserrat, Corbel,"URW Gothic", source-sans-pro,
+        sans-serif;
+      font-weight:normal
+      background-color; #c0c0c0>
+      border-radius:normal
+      padding: 20px;
+    }
+
+    main {
+      grid-template-columns: 1fr 2fr;
+      display: grid;
+      gap: 20px;
+      max-width: 80vw;
+      margin: 20px auto;
+    }
+    .primary {
+      /* grid-column: 1 / 3; */
+      
+      grid-column-start: 1;
+      grid-column-end: 3;
+    }
+
+    main {
+      grid-template-row: 1fr 2fr;
+      display:grid;
+      gap: 20px;
+      max-widith:80vw;
+      margin:20px auto;
+      grid-row: 2 / 4;
+    } assets
